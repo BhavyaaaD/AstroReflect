@@ -1,0 +1,31 @@
+{
+  "components": {
+    "Select": {
+      "appearances": {
+        "default": {
+          "mapping": {
+            "textFontFamily": "arial"
+          }
+        }
+      }
+    },
+    "SelectItem": {
+      "appearances": {
+        "default": {
+          "mapping": {
+            "textFontFamily": "arial"
+          }
+        }
+      }
+    },
+    "Button": {
+      "appearances": {
+        "default": {
+          "mapping": {
+            "text-font-family": "arial"
+          }
+        }
+      }
+    }
+  }
+}
